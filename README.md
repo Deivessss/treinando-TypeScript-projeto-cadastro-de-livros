@@ -1,0 +1,1 @@
+📌Treinando TypeScript. Em breve, vou refatorar o projeto Cadastro de Livros em TS, mas com diversas melhorias, como MVC/Controllers, ENV, etc.
